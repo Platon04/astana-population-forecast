@@ -1,0 +1,9 @@
+statistic,value
+OLS slope t,22.051807973063198
+"Mann-Kendall S, 1997-2025",406.0
+"Mann-Kendall Z, 1997-2025",7.597015044026804
+"Mann-Kendall Z, 1997-2016",6.131969718742824
+"Mann-Kendall Z, 2017-2025",3.6490022459988087
+"Theil-Sen slope, 1997-2016",30509.5
+"Theil-Sen slope, 2017-2025",66729.6
+Relative slope difference,0.7449698732300073
